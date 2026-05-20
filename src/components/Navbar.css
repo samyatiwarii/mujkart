@@ -1,0 +1,52 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #F2EFE4;
+  border-bottom: 1.5px solid #111;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 40px;
+}
+.nav-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+  color: #111;
+}
+.nav-logo span { color: #111; opacity: 0.45; }
+.nav-right { display: flex; align-items: center; gap: 12px; }
+.nav-search-input {
+  background: transparent;
+  border: none;
+  border-bottom: 1.5px solid #111;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  padding: 4px 8px;
+  color: #111;
+  overflow: hidden;
+}
+.nav-icon-btn {
+  background: none;
+  border: none;
+  font-size: 22px;
+  color: #111;
+  padding: 4px 8px;
+  transition: opacity 0.2s;
+}
+.nav-icon-btn:hover { opacity: 0.5; }
+.nav-sell-btn {
+  background: #111;
+  color: #F2EFE4;
+  border: none;
+  border-radius: 100px;
+  padding: 10px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  transition: transform 0.2s, background 0.2s;
+}
+.nav-sell-btn:hover { transform: scale(1.05); background: #333; }
+.nav-sell-btn:active { transform: scale(0.97); }

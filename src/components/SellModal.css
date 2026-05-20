@@ -1,0 +1,79 @@
+.modal-overlay {
+  position: fixed; inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+}
+.modal {
+  background: #F2EFE4;
+  border: 1.5px solid #111;
+  border-radius: 20px;
+  width: 100%; max-width: 460px;
+  max-height: 90vh; overflow-y: auto;
+}
+.modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 20px 24px 0;
+}
+.modal-title { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 1px; }
+.modal-close { background: none; border: none; font-size: 20px; color: #111; padding: 4px 8px; }
+.modal-close:hover { opacity: 0.5; }
+
+.modal-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 8px; }
+.modal-body label { font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: 0.06em; color: #666; margin-top: 8px; }
+.modal-body input {
+  background: #fff;
+  border: 1.5px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #111;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.modal-body input:focus { border-color: #111; }
+
+.modal-tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.modal-tab {
+  background: #fff;
+  border: 1.5px solid #ccc;
+  border-radius: 100px;
+  padding: 7px 16px;
+  font-size: 13px;
+  font-family: 'DM Sans', sans-serif;
+  color: #111;
+  transition: all 0.2s;
+}
+.modal-tab.active { background: #111; color: #F2EFE4; border-color: #111; }
+.modal-tab:hover:not(.active) { border-color: #111; }
+
+.modal-submit {
+  margin-top: 12px;
+  background: #111;
+  color: #F2EFE4;
+  border: none;
+  border-radius: 100px;
+  padding: 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  transition: transform 0.2s, background 0.2s;
+}
+.modal-submit:hover { background: #333; transform: translateY(-2px); }
+.modal-submit:active { transform: scale(0.98); }
+
+.modal-success {
+  padding: 60px 24px;
+  text-align: center;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+.modal-success-icon {
+  font-size: 48px;
+  margin-bottom: 12px;
+  animation: pop 0.4s ease;
+}
+@keyframes pop { 0%{transform:scale(0)} 80%{transform:scale(1.2)} 100%{transform:scale(1)} }

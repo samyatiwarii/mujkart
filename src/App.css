@@ -1,0 +1,56 @@
+.main { padding: 40px; max-width: 1400px; margin: 0 auto; }
+
+.section-tabs {
+  display: flex;
+  gap: 0;
+  border-bottom: 1.5px solid #111;
+  margin-bottom: 40px;
+}
+.section-tab {
+  position: relative;
+  background: none;
+  border: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #888;
+  padding: 12px 24px;
+  transition: color 0.2s;
+}
+.section-tab.active { color: #111; font-weight: 500; }
+.section-tab:hover { color: #111; }
+.tab-underline {
+  position: absolute;
+  bottom: -1.5px; left: 0; right: 0;
+  height: 2px;
+  background: #111;
+  border-radius: 2px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+}
+.empty-title { font-family: 'Bebas Neue', sans-serif; font-size: 40px; letter-spacing: 2px; margin-bottom: 8px; }
+.empty-sub { color: #888; font-size: 15px; }
+
+.footer {
+  border-top: 1.5px solid #111;
+  padding: 40px;
+  text-align: center;
+}
+.footer-logo {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 48px;
+  letter-spacing: 4px;
+  opacity: 0.12;
+  margin-bottom: 8px;
+}
+.footer-sub { font-size: 13px; color: #888; }

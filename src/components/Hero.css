@@ -1,0 +1,64 @@
+.hero {
+  position: relative;
+  padding: 80px 40px 60px;
+  overflow: hidden;
+  text-align: center;
+  border-bottom: 1.5px solid #111;
+}
+.hero-blobs { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.5;
+}
+.blob-pink { width: 300px; height: 300px; background: #F4C6C6; top: -80px; left: -60px; animation: float1 8s ease-in-out infinite; }
+.blob-yellow { width: 250px; height: 250px; background: #F5E6A3; bottom: -60px; right: 10%; animation: float2 10s ease-in-out infinite; }
+.blob-lavender { width: 200px; height: 200px; background: #D4C6F0; top: 20%; right: -40px; animation: float3 7s ease-in-out infinite; }
+
+@keyframes float1 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(20px,-20px)} }
+@keyframes float2 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-15px,15px)} }
+@keyframes float3 { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-10px,-25px)} }
+
+.hero-title {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+.hero-letter {
+  display: inline-block;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(80px, 14vw, 180px);
+  line-height: 0.9;
+  color: #111;
+  letter-spacing: -2px;
+}
+.hero-sub {
+  position: relative;
+  z-index: 1;
+  font-size: 16px;
+  color: #555;
+  margin-top: 20px;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+.hero-pills {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+.hero-pill {
+  background: #111;
+  color: #F2EFE4;
+  border-radius: 100px;
+  padding: 8px 20px;
+  font-size: 13px;
+  font-weight: 400;
+}

@@ -1,0 +1,30 @@
+.cursor-dot {
+  width: 10px;
+  height: 10px;
+  background: #111;
+  border-radius: 50%;
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 99999;
+  transition: opacity 0.2s;
+}
+.cursor-dot.hidden { opacity: 0; }
+
+.cursor-ring {
+  width: 44px;
+  height: 44px;
+  border: 2px solid #111;
+  border-radius: 50%;
+  position: fixed;
+  top: 0; left: 0;
+  pointer-events: none;
+  z-index: 99998;
+  transition: width 0.3s ease, height 0.3s ease, background 0.3s ease, border-color 0.3s ease;
+}
+.cursor-ring.big {
+  width: 60px;
+  height: 60px;
+  background: rgba(17,17,17,0.08);
+  border-color: #111;
+}
